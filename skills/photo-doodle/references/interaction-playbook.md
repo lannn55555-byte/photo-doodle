@@ -49,13 +49,16 @@ Strict 2-Image Input Roles:
 - Image 2 (Non-Semantic Pen Calibration Sheet ONLY): <SKILL_DIR>/resources/style-refs/pen-calibration-sheet.png
   Controls ONLY physical pen behavior (fast drifting sweeps, missed junctions, dry breaks, ink pooling at stops, localized retracing at one knot). Ignore all shapes/positions in the sheet.
 
-Concise Scene Plan:
+Concise One-Beat Scene Plan (Stroke-Budget & Deletion Gate — v8.5):
 - Ink Color: Strictly ONE dry matte color — <Deep Matte Black Fine-Pen Ink / Crisp Matte Off-White Dip-Pen Ink>.
-- 1 Primary Hero Group (Realistic World Scale + Exact Gaze/Orientation + Anti-Straightening Distortion):
-  - Subject, Pose & Gaze: <Specify exact facing/gaze direction toward the real photo target, realistic scale, 12–25° tilt/bend, extreme internal part-ratio contrast, and logical 3D contact/occlusion.>
-  - Visual-Leading Extension (if small): <1 sparse, open sweeping physical line/structure linking the hero to the real photo.>
-  - Open Unclosed Space & ONE Recognition Knot: <Explicitly state what 60–75% stays open/unclosed + the exact ONE compact knot for localized multi-pass retracing.>
-- 0–2 Ultra-Tiny Accents (`1/6–1/10` scale, total focal points <= 3): <Describe 1–2 tiny broken fine-pen echoes.>
+- One-Beat Visual Punchline (NO multi-prop comic strips!): <1 sentence witty interaction using one of the 4 Wit Engines.>
+- Exact Stroke Budget (ONLY 4–7 Disconnected Marks Total — DO NOT ADD EXTRA PARTS):
+  1. <Mark 1: e.g., 1 broken open upper arc...>
+  2. <Mark 2: e.g., 2 tiny deadpan dot eyes...>
+  3. <Mark 3: e.g., 1–2 open elongated lines reaching out to tug a real shadow/edge...>
+  (Include exact gaze/orientation, 12–25° tilt/distortion, and ONE compact recognition knot for localized retracing.)
+- EXPLICIT DELETION LIST (MUST NOT EXIST — LEAVE 100% UNTOUCHED PHOTO HERE):
+  - DELETE <e.g., entire torso, belly, back, closed head/face outline, mouth, legs, feet, fingers, extra props>.
 
 [PASTE VERBATIM v8.3 STYLE KERNEL FROM SKILL.md HERE WORD-FOR-WORD]
 

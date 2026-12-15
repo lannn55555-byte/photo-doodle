@@ -50,11 +50,14 @@ Overlay a relaxed, witty, **strictly monochrome fine-physical-pen** drawing onto
 
 ---
 
-## Execution Workflow
+## Execution Workflow (with Mandatory Stroke-Budget & Deletion Gate — v8.5)
 
-1. **Inspect Photo**: Identify the real subject, solid surfaces/occluding edges, and monochrome ink color (matte black vs. matte off-white).
-2. **Plan Concisely**: Specify (a) realistic-scale hero + exact gaze/orientation + explicit 12–25° distortion & internal ratio contrast, (b) visual-leading extension if small, (c) exact ONE recognition knot for localized retracing + what 60–75% stays open/unclosed, and (d) 0–2 ultra-tiny accents.
-3. **Generate Once (2 Images Only)**:
-   - **With image tool/subagent/MCP**: Attach **ONLY Image 1 (Base Photo) + Image 2 (`resources/style-refs/pen-calibration-sheet.png`)**, pass the concise plan + **Verbatim v8.3 Style Kernel** word-for-word, and enforce **"Generate ONCE and return immediately—no silent retries."**
-   - **Without image tool**: Output the ready-to-paste v8.3 brief + the 2 image paths.
+1. **Inspect Photo**: Identify the real subject, solid surfaces/occluding edges/shadows, and monochrome ink color (deep matte black vs. crisp matte off-white).
+2. **One-Beat Wit + Stroke-Budget & Deletion Gate (根治封闭与细节过多的硬闸门)**:
+   - **Compress to ONE Single Visual Punchline (`单拍冷幽默`)**: Pick 1 anti-cliché wit twist (Reality Hijack / Caught-in-the-Act / Deadpan Absurdity / 4th-Wall Shadow Rebel). **BAN multi-prop comic strips** (never stack 3+ actions or extra props like "climbing + rope + dropped key").
+   - **Enumerate Exact Stroke Budget (≤ 5–8 Disconnected Marks Total)**: Do NOT describe a full anatomical body or complete object! Explicitly list the **exact 4–7 disconnected marks to draw** (e.g., Mark 1: one open brow arc; Mark 2: two tiny dots; Mark 3: two open stretched arm lines pinching a real shadow).
+   - **Write Explicit Structural Deletion List (`点名删除清单`)**: Explicitly name every connecting body part/edge that **MUST NOT EXIST** (e.g., *DELETE torso, belly, closed face outline, legs, feet, mouth, and extra props — leave 100% untouched photo between the marks!*).
+3. **Generate Once (Strict 2-Image Input)**:
+   - **With image tool/subagent/MCP**: Attach **ONLY Image 1 (Base Photo) + Image 2 (`resources/style-refs/pen-calibration-sheet.png`)**, pass the Stroke-Budget + Explicit Deletion List + **Verbatim v8.3 Style Kernel** word-for-word, and enforce **"Generate ONCE and return immediately—no silent retries."**
+   - **Without image tool**: Output the ready-to-paste v8.5 brief + the 2 image paths.
 4. **Deliver**: Inspect via `read_file` and present concisely with 1–2 sentences.
