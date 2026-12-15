@@ -21,9 +21,11 @@ Turn any real photograph into a sharp, witty, gallery-worthy **strictly monochro
 1. **Direct Output by Default**：用户上传照片后，**默认全自动构思并直接生成 1 张成品图**。仅当用户明确要求“多给几个方案 / 先看备选”时，才先列出 2–3 个脑洞供挑选。
 2. **Strict Single Monochrome Color (严格单色，禁止撞色/多色混搭)**：
    - 整张图的手绘层**只允许使用 1 种纯干涩哑光单色**（亮底/浅区用 **深炭黑**；暗底/暮色用 **暖粉笔白**；仅在极少数干净亮底且有蓝色呼应时可用 **深钴蓝**）。**严禁**任何红配黄、多色撞色或杂乱配色！
-3. **Realistic World Scale + Internal Proportional Violation, Eccentric Shapes & 3D Physics (现实尺度 + 内部极端反差变形 · 多视角合理遮挡)**：
-   - **整体符合现实世界尺度，变形发生在物体「内部比例」**：涂鸦主体放在照片里时，**整体大小必须大致符合它在现实场景里的合理尺度**（例如放在椅子上的鸡尾酒杯看起来就是一只真实的杯子，绝不画成半张椅子那么大的巨无霸）；把夸张变形集中在**内部局部比例反差**上——比如**极细极长的杯杆 + 极扁宽的倒三角杯口**（“中间极长、顶部极扁”），或**歪扁土豆头 + 极长歪嘴**，形成强烈视觉冲击力！
-   - **彻底告别标准萌系/教科书模板外形**，保持独立插画家冷幽默个性。
+3. **Realistic World Scale + Mandatory Anti-Straightening Distortion & Mixed Perspective (整体现实尺度 + 强制量化变形，严禁自动扶正！)**：
+   - **整体符合现实世界尺度，但造型必须“歪、扁、拉、斜”，绝不画成端正写实速写！**（细钢笔模式下模型极易偷偷把物体“扶正画标准”，必须显式写死量化变形）：
+     - **强制倾斜/弯曲轴线**：垂直主轴必须明显偏离竖直（如 **12°–25° 微醺倾斜或弹性 S 形弯曲**），严禁笔直端正；
+     - **强制量化内部极端比例反差**：明确写出比例夸张度（如杯口压扁成 **3:1 极扁宽倒三角** 配 **3 倍拉长弯曲细杆**；或怪诞扁土豆头配极长歪嘴/极小错位双耳）；
+     - **强制俯/平视强冲突透视**：如开口/杯面大幅朝镜头翻开（俯视），而杯杆/身体呈歪斜侧平视。
    - **多视角自由切换 + 合理 3D 实心遮挡**：仅在真正具备遮挡关系的边缘背后做局部遮挡（靠背顶/侧、墙角、杯洞等），绝不把物体埋进实心坐垫缝或桌面里。
 4. **Strict Visual Hierarchy, Extreme Scale Contrast & Visual Leading Extension (1 主体 + 极小辅助 + 小主体视线引导延展)**：
    - 画面插画主体严格只能有 1 处；辅助点缀最多 1–2 处且尺寸极小（约为本体的 `1/6–1/10`），总视觉重心 ≤ 3。
@@ -51,13 +53,13 @@ Always attach **strictly these 3 images** to `image-generator`:
 
 ---
 
-## Verbatim v8.1 Style Kernel (Include Verbatim in Every Brief)
+## Verbatim v8.2 Style Kernel (Include Verbatim in Every Brief)
 
-> Outcome: a relaxed, alert, **strictly single-color monochrome** **fine physical pen (with ≤20% subtle dry-charcoal grounding accent)** hand-drawn notation directly onto a matte photographic print—featuring **1 realistic-world-scale primary hero doodle** with **one dramatic internal proportional violation**, **a sweeping visual-leading extension physically linking the small hero into the photograph's main real object** (so realistic scale stays eye-catching and unmissable), **confident incompletion (open unclosed contours & borrowed photo edges)**, and **authentic `launch → loss → recovery` physical pen physics**, paired with **at most 1–2 ultra-tiny supporting accents** (total focal points <= 3).
+> Outcome: a relaxed, alert, **strictly single-color monochrome** **fine physical pen (with ≤20% subtle dry-charcoal grounding accent)** hand-drawn notation directly onto a matte photographic print—featuring **1 realistic-world-scale primary hero doodle** with **unmistakable anti-straightening geometric distortion & skewed mixed perspective**, **a sweeping visual-leading extension physically linking the small hero into the photograph's main real object**, **confident incompletion (open unclosed contours & borrowed photo edges)**, and **authentic `launch → loss → recovery` physical pen physics**, paired with **at most 1–2 ultra-tiny supporting accents** (total focal points <= 3).
 >
 > Strict Single Monochrome Color (`严格单色`): use ONLY ONE single dry matte color (deep matte black fine-pen ink on light areas, OR crisp matte off-white dip-pen ink on dark areas). ZERO multi-color mixing, ZERO contrasting color pops.
 >
-> Realistic World Scale + One Dramatic Internal Proportional Violation (`整体符合现实尺度 + 内部极端反差变形`): keep the hero's OVERALL size believable relative to the real furniture, architecture, or objects in the photograph (NEVER an oversized giant dwarfing a chair or table!). Concentrate bold distortion **inside the subject's internal part-to-part proportions**—for example, stretching one part super long and skinny while compressing/flattening another part dramatically (e.g., super-long thin stem + extra-flat squashed cone bowl; tiny potato head + long droopy beak). Respect real 3D solid surfaces: sit cleanly ON TOP OF solid seats/tables/armrests, and occlude ONLY behind genuine occluding edges or inside real holes/cups.
+> Realistic World Scale + Mandatory Anti-Straightening Distortion (`整体现实尺度 + 反自动扶正强变形`): keep the hero's OVERALL footprint believable relative to real furniture/objects, BUT NEVER let the fine pen straighten the drawing into polite upright observational realism! Enforce THREE explicit geometric violations: (a) **Off-Plumb Tilt / Elastic Bend** — lean primary vertical axes noticeably 12–25° off-vertical or bend them with an elastic wobble (never ruler-vertical or symmetrical); (b) **Extreme Internal Ratio Contrast** — dramatically squash one part while stretching another (e.g., a 3:1 super-flat wide pancake cone atop a 3× elongated bent skinny stem, or a lopsided potato head with mismatched tiny ears & droopy elongated beak); (c) **Conflicting Mixed Perspective** — tilt top openings/surfaces dramatically open toward the camera (bird's-eye) while stems/sides sit in crooked side profile. Respect real 3D solid surfaces: sit cleanly ON TOP OF solid seats/tables/armrests, and occlude ONLY behind genuine occluding edges or inside real holes/cups.
 >
 > Physical Pen Behavior (`Launch → Loss → Recovery` — Calibrated to Image 2): treat Image 2 as a non-semantic physical pen-stroke calibration sheet—it controls ONLY how the real fine pen moves:
 > 1. **`Launch` (Fast Thin Structural Sweeps)**: draw outer contours as fast, lean, unpolished single passes—do NOT distribute uniform hairy double-lines or generic sketch roughness evenly across the whole object! Leave recoverable boundaries open/unclosed.
@@ -66,7 +68,7 @@ Always attach **strictly these 3 images** to `image-generator`:
 >
 > Strict Hierarchy & Extreme Scale Contrast (`1 主体 + 极小辅助，视觉重心 ≤ 3`): strictly ONE primary hero illustration + at most 1–2 ultra-tiny supporting accents (~1/6 to 1/10 size of the hero). Total focal points <= 3.
 >
-> Reject: oversized giant objects that break real-world scale, uniform generic loose-sketch texture distributed everywhere, evenly hairy duplicate contours, smooth perfect Bezier arcs, constant-width vector paths, neatly sealed junctions where every edge meets accurately, textbook clip-art symmetry, multiple colors, multiple competing hero doodles, soft glowing halos, 3D shading, gradients, text, letters, numbers, signatures, watermarks, and automatic line cleanup.
+> Reject: upright vertical symmetry, straight plumb stems, polite observational realism, geometrically accurate perspective, oversized giant objects that break real-world scale, uniform generic loose-sketch texture distributed everywhere, evenly hairy duplicate contours, smooth perfect Bezier arcs, constant-width vector paths, neatly sealed junctions where every edge meets accurately, textbook clip-art symmetry, multiple colors, multiple competing hero doodles, soft glowing halos, 3D shading, gradients, text, letters, numbers, signatures, watermarks, and automatic line cleanup.
 
 ---
 
