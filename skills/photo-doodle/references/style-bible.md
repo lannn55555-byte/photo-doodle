@@ -1,28 +1,32 @@
-# Visual Style Bible v7.0: Strict Monochrome · Exaggerated Distortion · Extreme Scale Contrast
+# Visual Style Bible v8.2: Physical Fine Pen · Anti-Straightening Distortion · Visual-Leading Extension
 
-Locks `photo-doodle` to a razor-sharp, gallery-grade monochrome editorial aesthetic: **1 boldly distorted hero + 0–2 ultra-tiny supporting accents**, strictly **1 single matte ink color**, and **60–75% un-drawn Zen line economy**.
+Zero-conflict visual specification for `photo-doodle` v8.2.
 
 ---
 
-## 1. Strict Single Monochrome Color (彻底去除撞色/多色)
+## 1. Strict Single Monochrome Color (严格单色)
 
-- **One Color Only**: Deep Matte Charcoal Black (light backgrounds) OR Warm Matte Chalky Off-White (dark backgrounds), or rarely Deep Matte Cobalt Blue on clean bright photos.
-- **ZERO multi-color mixing, ZERO contrasting orange/yellow/red color pops.** Pure monochrome discipline keeps the work timeless, sharp, and cohesive across every photo.
+- **One Color Only**: Deep Matte Black Fine-Pen Ink + subtle charcoal grounding (light areas) OR Crisp Matte Off-White Dip-Pen Ink + subtle dry chalk grounding (dark areas), or rarely Deep Matte Cobalt Blue on clean bright photos.
+- **ZERO multi-color mixing, ZERO contrasting color pops.**
 
-## 2. Eccentric Authorial Shape Language, Bold Distortion & Dynamic Viewpoints (`ref-08`, `ref-09`, `ref-10`, `ref-11`)
+## 2. Realistic World Scale + Mandatory Anti-Straightening Distortion (`v8.2`)
 
-- **Anti-Clip-Art Authorial Personality (`反标准外形 · 打破黄金分割`)**: NEVER draw symmetrical cute Pinterest cats, textbook biological birds, or balanced golden-ratio anatomy! Warp heads/bodies into **weird potato, bean, thumb, or flat-top boxy silhouettes** (`ref-10`, `ref-11`), give ears/beaks/limbs **absurdly mismatched or rubbery elongated shapes**, and place eyes **deadpan, off-center, or awkwardly close together**.
-- **Dynamic Viewpoints (`多视角切换`)**: Freely use **front-on, side profile, top-down bird's-eye, low-angle worm's-eye, or 3/4 angle** matching the photo's spatial drama—never default solely to flat eye-level side profiles.
-- **Partial Cropping & Real-Object Occlusion (`不必画全，允许被真实物体挡住一半`)**: Let the doodle peek from the frame edge or sit partially hidden behind real walls, books, cups, eaves, or carriages to create effortless 3D integration.
+- **Believable World Footprint**: The hero object/creature stays roughly believable in overall size relative to real furniture, architecture, or objects in the photo (NEVER an oversized giant dwarfing a chair or table).
+- **Never Let Fine Pen Straighten Into Polite Realism**: Explicitly enforce THREE geometric violations:
+  1. **Off-Plumb Tilt / Elastic Bend (`12°–25°`)**: Primary vertical axes noticeably lean or bend with elastic wobble—never upright vertical symmetry.
+  2. **Extreme Internal Part-Ratio Contrast**: Squash one part dramatically while stretching another (e.g., `3:1` flat-wide pancake cone bowl on a `3×` elongated bent skinny stem; lopsided potato head with mismatched tiny ears & droopy elongated beak).
+  3. **Conflicting Mixed Perspective**: Top rims/openings tilted wide open toward the camera (bird's-eye) while stems/sides sit in crooked side profile.
+- **Dynamic Viewpoints & Logical 3D Solid-Surface Occlusion (`v7.6`)**: Freely choose front-on, side profile, top-down, low-angle, or 3/4 viewpoints. Sit cleanly **ON TOP OF** solid seats, tables, and armrests; occlude **ONLY** behind genuine occluding edges (top/side of backrest, wall corner, bridge slab, book spine) or inside real holes/cups—never bury a body inside a solid cushion seam.
 
-## 3. Strict Visual Hierarchy & Extreme Scale Contrast (1 主体 + 极小辅助，重心 ≤ 3)
+## 3. Strict Visual Hierarchy & Visual-Leading Extension (`v8.1`)
 
-- **Strictly 1 Primary Hero Subject**: Only ONE doodle acts as the protagonist.
-- **0–2 Ultra-Tiny Supporting Accents (Total Focal Points ≤ 3)**: Any secondary element must serve purely as a quiet echo/reaction to the hero.
-- **Extreme Scale Contrast (拒绝中庸尺寸)**: Either **BOLD/LARGE Hero + ULTRA-TINY Supporting Marks (1/6–1/10 size)**, OR **ULTRA-TINY Hero + micro-specks**. NEVER place multiple mediocre mid-sized doodles competing for attention.
+- **1 Primary Hero Group + 0–2 Ultra-Tiny Supporting Accents (Total Focal Points ≤ 3)**: Supporting accents must be dramatically smaller (`~1/6 to 1/10` hero size)—never competing mid-sized clutter.
+- **Visual-Leading Extension (for Small Realistic Heroes)**: When a realistic-scale hero (e.g., a cocktail glass or tiny bird) is physically small, do NOT bloat it into a giant—instead connect it into the photograph's main real object using **1 sparse, open, sweeping physical extension** (e.g., a draped open-contour towel overlapping onto a real beach towel, a long diagonal leash, a wind sweep, or a shadow trail).
 
-## 4. Fountain-Pen Dominant (75–80%) + Open Primary Lines vs. Fine Drafting Hairlines (`v7.3`)
+## 4. Physical Pen Behavior: `Launch → Loss → Recovery` (`v8.0`, Calibrated to `ref-12-pen-calibration.png`)
 
-- **Open, Unclosed Primary Lines (`主识别线不封闭` — 60–75% Un-Drawn)**: Draw ONLY the bare-minimum open structural strokes (e.g., omit the entire belly, side wall, or face outline—let negative space and real photographic edges complete the form).
-- **Fine Scratchy Fountain-Pen Multi-Pass Drafting Hairlines (`极细钢笔反复草稿线` — 75–80% Dominant)**: Around those few open primary strokes, weave **distinctly thinner (`1/3–1/4` width of the main stroke), lighter (`35–55%` opacity), needle-fine scratchy fountain-pen searching passes**, corner overshoots, and broken-ink skips—clearly distinct from the primary line (NEVER two equally thick chalk stripes!).
-- **Dry Chalk Accent Only (20–25%)**: Sparse dry crumbly chalk texture on 1–2 heavy primary press points + 1 subtle powdery rubbed monochrome shadow smudge. Zero digital glow, zero text, 100% untouched original photo.
+Reject uniform "generic loose-sketch filter" double-lines everywhere! Follow real fine-pen tempo:
+1. **`Launch` (Fast Thin Single Sweeps)**: Lean, quick structural strokes leaving **60–75% of recoverable boundaries open/unclosed** while borrowing real photographic edges.
+2. **`Loss` (Structural Drift, Missed Junction & Ink Pooling)**: At least 1 visible lateral drift/lurch, 1 missed junction or displaced restart, blunt starts, sudden stops, dry ink breaks (`断墨`), and tiny dark ink-pooling dots where the pen slows or stops.
+3. **`Recovery` (Localized Multi-Pass Retracing at ONE Recognition Knot)**: Concentrate needle-fine, slightly offset multi-pass pen retracing and darker ink density **ONLY at ONE compact recognition knot** (e.g., olive-pick/rim, contact point, or beak/eye cluster).
+4. **Minimal Dry-Charcoal Grounding (≤20% Accent Only)**: At most one whisper-faint powdery monochrome rubbed shadow smudge. Zero digital glow, zero text, 100% untouched original photo.
