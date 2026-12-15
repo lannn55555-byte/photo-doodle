@@ -25,16 +25,13 @@ Instead, pick **1 of these 4 Wit Engines** to make the viewer smile or say *"wai
 4. **4th-Wall / Rebellious Shadow (破壁与叛逆影子)**：
    - Give a real object a **rebellious shadow** that doesn't match it (a cup's shadow turning into a cat, a pole's shadow running away), or have a crooked hand/claw reach in from outside the photo edge to flick a real switch/light.
 
-## Subject Diversity Pool (8 大非人物方向优先，抽象小人 ≤ 15%)
-1. 歪斜生活器物伴生（高脚杯、茶壶、歪台灯、小梯子、酒瓶 + 视线引导延展毛巾/桌布）
-2. 植物蔓生与破框生长（从书缝、杯口、窗角、口袋长出的断墨枝叶野花）
-3. 极简怪诞小动物借位（扁土豆头海鸟、扒书沿小猫、铁轨长猫、怪蛙）
-4. 浮空极简轮廓手介入（翻页、倒水、轻托、点火柴、轻触真实物体）
-5. 超现实微景观与借物造景（小纸船、屋檐风铃、绳吊真灯光、迷你跳水梯）
-6. 气候天象与氛围可视化（专属下雨歪小云、尖顶歪月亮、断续风痕与声波）
-7. 真实物体延伸与叛逆影子（插进冰块的歪吸管、从真实影子长出的意外轮廓）
-8. 克制物体拟人点睛（歪小帽、细短腿、2–3 笔极简神态）
-9. 拉伸无五官抽象小人（≤ 15%，绝不连续重复）
+## Non-Human Motif × Wit Matrix (非人物题材必须绑定脑洞反转，禁止静态摆拍！)
+
+Never draw a static "pretty decoration" (no polite hanging plants, plain teacups, or safe sailboats). Every non-human motif MUST execute one of the 4 Wit Engines above (human figures ≤ 15%, never consecutive):
+- **错用物体/道具（Reality-Hijacking Props）**：海平线夹歪袜子/晾衣夹、大海里的浴缸拉链塞或潜望镜、把斜阴影当滑梯的歪斜小滑板、把斑马线当琴键按下去的怪手；
+- **抓现行的小动物（Mischievous Abstract Animals）**：把红绿灯箱当逗猫棒拍打的歪猫爪、偷拽路人影子的怪鸟、顺着铁轨拉长成列车的怪猫、从杯洞偷喝的扁头海鸟；
+- **破壁的浮空怪手 / 叛逆影子（4th-Wall Hands & Rebellious Shadows）**：从画幅外伸手去拉海平线拉链/按红绿灯按钮、或者照片里真实物体的影子自己长出意外轮廓偷偷溜走；
+- **越狱/活过来的画面内元素（Escaping Photo Elements）**：红绿灯箱里的发光小人正撑开灯箱往外爬、书封上的鱼跳出书页、路灯灯光被一根歪衣架吊起来。
 
 ---
 
