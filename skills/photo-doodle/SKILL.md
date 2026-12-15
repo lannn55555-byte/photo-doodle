@@ -25,8 +25,9 @@ Turn any real photograph into a sharp, witty, gallery-worthy **strictly monochro
    - **整体符合现实世界尺度，变形发生在物体「内部比例」**：涂鸦主体放在照片里时，**整体大小必须大致符合它在现实场景里的合理尺度**（例如放在椅子上的鸡尾酒杯看起来就是一只真实的杯子，绝不画成半张椅子那么大的巨无霸）；把夸张变形集中在**内部局部比例反差**上——比如**极细极长的杯杆 + 极扁宽的倒三角杯口**（“中间极长、顶部极扁”），或**歪扁土豆头 + 极长歪嘴**，形成强烈视觉冲击力！
    - **彻底告别标准萌系/教科书模板外形**，保持独立插画家冷幽默个性。
    - **多视角自由切换 + 合理 3D 实心遮挡**：仅在真正具备遮挡关系的边缘背后做局部遮挡（靠背顶/侧、墙角、杯洞等），绝不把物体埋进实心坐垫缝或桌面里。
-4. **Strict Visual Hierarchy & Extreme Scale Contrast (1 主体 + 极小辅助，视觉重心 ≤ 3)**：
+4. **Strict Visual Hierarchy, Extreme Scale Contrast & Visual Leading Extension (1 主体 + 极小辅助 + 小主体视线引导延展)**：
    - 画面插画主体严格只能有 1 处；辅助点缀最多 1–2 处且尺寸极小（约为本体的 `1/6–1/10`），总视觉重心 ≤ 3。
+   - **小主体视线引导法（防止现实尺度下太不明显）**：当现实尺度的主体体积偏小时（如一只酒杯、一只小鸟），绝不靠硬把物体放大成巨无霸来抢眼，而是用 **1 条松弛、开放、长扫的物理延展结构**把视线直接引向主体并和照片里的真实大物体连成一体——例如：在扶手上搭半条手绘断墨毛巾顺势延展叠加到座椅的真实毛巾上、拉一根长斜线牵引绳/风痕/水波、或顺着真实物件边缘延伸出一道长轮廓线，让整个画面自然聚光到小主体上。
 5. **Physical Pen Behavior (`Launch → Loss → Recovery`, 75–80% Fine Pen × 20% Dry Chalk)**:
    - **打破“均匀草稿滤镜感”**：不要在全图到处平均地画毛躁双线！采用真实钢笔速写的三态节奏（参考 `ref-12-pen-calibration.png`）：
      1. **`Launch`（快拉主线）**：几笔干脆、纤细、低密度的快速结构长线，60–75% 轮廓留白不封闭 + 借景成线；
@@ -50,9 +51,9 @@ Always attach **strictly these 3 images** to `image-generator`:
 
 ---
 
-## Verbatim v8.0 Style Kernel (Include Verbatim in Every Brief)
+## Verbatim v8.1 Style Kernel (Include Verbatim in Every Brief)
 
-> Outcome: a relaxed, alert, **strictly single-color monochrome** **fine physical pen (with ≤20% subtle dry-charcoal grounding accent)** hand-drawn notation directly onto a matte photographic print—featuring **1 realistic-world-scale primary hero doodle** with **one dramatic internal proportional violation** (e.g., extra-long skinny stem + super-flat wide squashed cone bowl), **confident incompletion (open unclosed contours & borrowed photo edges)**, and **authentic `launch → loss → recovery` physical pen physics**, paired with **at most 1–2 ultra-tiny supporting accents** (total focal points <= 3).
+> Outcome: a relaxed, alert, **strictly single-color monochrome** **fine physical pen (with ≤20% subtle dry-charcoal grounding accent)** hand-drawn notation directly onto a matte photographic print—featuring **1 realistic-world-scale primary hero doodle** with **one dramatic internal proportional violation**, **a sweeping visual-leading extension physically linking the small hero into the photograph's main real object** (so realistic scale stays eye-catching and unmissable), **confident incompletion (open unclosed contours & borrowed photo edges)**, and **authentic `launch → loss → recovery` physical pen physics**, paired with **at most 1–2 ultra-tiny supporting accents** (total focal points <= 3).
 >
 > Strict Single Monochrome Color (`严格单色`): use ONLY ONE single dry matte color (deep matte black fine-pen ink on light areas, OR crisp matte off-white dip-pen ink on dark areas). ZERO multi-color mixing, ZERO contrasting color pops.
 >
