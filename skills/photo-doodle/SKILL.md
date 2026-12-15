@@ -21,7 +21,7 @@ Overlay a relaxed, witty, **strictly monochrome fine-physical-pen** drawing onto
 1. **Single-Pass Direct Output**：用户上传照片后，**默认全自动构思并单次直出 1 张成品图**（严禁后台静默多次重试）。仅当用户要求“先看备选”时先列 2–3 个脑洞。
 2. **Strict 2-Image Input (零具象参考图污染)**：每次生图**只传 2 张图**：
    - **Image 1**：用户原照片（100% 保持不变）；
-   - **Image 2**：`resources/style-refs/ref-12-pen-calibration.png`（非语义纯物理钢笔校准图）。
+   - **Image 2**：`resources/style-refs/pen-calibration-sheet.png`（非语义纯物理钢笔校准图）。
    - **严禁**再附加带具体人物/动物/闭合漫画轮廓的第 3 张参考图（防止模型抄偏朝向或退化成封闭粗黑线）。
 3. **Strict Single Monochrome Color**：整张图只用 **1 种纯干涩哑光单色**（亮区用深哑光黑细钢笔墨；暗区用哑光暖白蘸水笔墨），绝不混色。
 4. **Realistic World Scale + Explicit Anti-Straightening Distortion + 3D Physics**：
@@ -48,6 +48,6 @@ Overlay a relaxed, witty, **strictly monochrome fine-physical-pen** drawing onto
 1. **Inspect Photo**: Identify the real subject, solid surfaces/occluding edges, and monochrome ink color (matte black vs. matte off-white).
 2. **Plan Concisely**: Specify (a) realistic-scale hero + exact gaze/orientation + explicit 12–25° distortion & internal ratio contrast, (b) visual-leading extension if small, (c) exact ONE recognition knot for localized retracing + what 60–75% stays open/unclosed, and (d) 0–2 ultra-tiny accents.
 3. **Generate Once (2 Images Only)**:
-   - **With image tool/subagent/MCP**: Attach **ONLY Image 1 (Base Photo) + Image 2 (`resources/style-refs/ref-12-pen-calibration.png`)**, pass the concise plan + **Verbatim v8.3 Style Kernel** word-for-word, and enforce **"Generate ONCE and return immediately—no silent retries."**
+   - **With image tool/subagent/MCP**: Attach **ONLY Image 1 (Base Photo) + Image 2 (`resources/style-refs/pen-calibration-sheet.png`)**, pass the concise plan + **Verbatim v8.3 Style Kernel** word-for-word, and enforce **"Generate ONCE and return immediately—no silent retries."**
    - **Without image tool**: Output the ready-to-paste v8.3 brief + the 2 image paths.
 4. **Deliver**: Inspect via `read_file` and present concisely with 1–2 sentences.

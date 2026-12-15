@@ -5,7 +5,7 @@ Concise, zero-conflict visual specification for `photo-doodle` v8.3.
 ---
 
 ## 1. Strict 2-Image Input (Zero Reference Leakage)
-- Attach **ONLY** `Image 1 (Base Photo)` + `Image 2 (resources/style-refs/ref-12-pen-calibration.png)`.
+- Attach **ONLY** `Image 1 (Base Photo)` + `Image 2 (resources/style-refs/pen-calibration-sheet.png)`.
 - Never pass a 3rd concrete character/object reference image with closed cartoon outlines—it hijacks character pose/gaze and overrides open fine-pen physics.
 
 ## 2. Physical Pen Tempo: `Launch → Loss → Recovery`

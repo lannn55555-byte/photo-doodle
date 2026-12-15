@@ -1,6 +1,6 @@
 # Photo-to-Doodle Interaction Playbook v8.3 (2 图无污染 · 精简高信噪比)
 
-Always attach **ONLY 2 images** (Base Photo + `ref-12-pen-calibration.png`) and paste the **Verbatim v8.3 Style Kernel** from `../SKILL.md` word-for-word.
+Always attach **ONLY 2 images** (Base Photo + `pen-calibration-sheet.png`) and paste the **Verbatim v8.3 Style Kernel** from `../SKILL.md` word-for-word.
 
 ---
 
@@ -28,7 +28,7 @@ Strict Execution Rule:
 Strict 2-Image Input Roles:
 - Image 1 (Base Photo — PRESERVE 100%): <ABSOLUTE_PATH_TO_USER_PHOTO>
   Keep the photograph completely intact. Draw only a dry, matte 2D fine-pen layer on top.
-- Image 2 (Non-Semantic Pen Calibration Sheet ONLY): <SKILL_DIR>/resources/style-refs/ref-12-pen-calibration.png
+- Image 2 (Non-Semantic Pen Calibration Sheet ONLY): <SKILL_DIR>/resources/style-refs/pen-calibration-sheet.png
   Controls ONLY physical pen behavior (fast drifting sweeps, missed junctions, dry breaks, ink pooling at stops, localized retracing at one knot). Ignore all shapes/positions in the sheet.
 
 Concise Scene Plan:
