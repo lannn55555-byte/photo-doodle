@@ -1,8 +1,8 @@
-# photo-doodle (照片融合手绘插画 Skill · v8.3)
+# photo-doodle (照片融合手绘插画 Skill · v8.6)
 
 An AI Agent Skill that transforms any user-uploaded photograph into a **strictly single-color monochrome, fine-physical-pen hand-drawn mixed-media artwork**—preserving the original photograph 100% while overlaying 1 realistic-world-scale, boldly distorted interactive doodle with **zero text**.
 
-## What Makes v8.3 Reliable
+## What Makes v8.6 Reliable
 - **Clean 2-Image Input (Zero Reference Leakage)**: Passes ONLY the user's base photo + a non-semantic physical pen calibration sheet (`pen-calibration-sheet.png`), eliminating pose hijacking and closed cartoon-outline leakage from concrete character references.
 - **High-Signal ~175-Word Verbatim Kernel**: Lean, zero-bloat instructions that keep full model attention on physical pen texture, open negative space, exact gaze/interaction, and distortion.
 - **Physical Fine-Pen Tempo (`Launch → Loss → Recovery`)**: Fast open sweeps leaving 60–75% unclosed negative space & borrowing photo edges (`Launch`), visible drift / missed junctions / dry breaks / ink-pooling stop dots (`Loss`), and localized multi-pass retracing ONLY at ONE compact recognition knot (`Recovery`).
@@ -35,7 +35,7 @@ Clone this repository and copy `skills/photo-doodle/` into your agent's skills d
 - **Claude Code**: `<workspace>/.claude/skills/photo-doodle/` or `~/.claude/skills/photo-doodle/`
 - **Cursor**: `<workspace>/.cursor/skills/photo-doodle/` or `~/.cursor/skills/photo-doodle/`
 
-> **Note for agents without a built-in image generator**: If your agent has an image-generation/editing MCP or subagent, it will generate the finished image directly in a single pass. Otherwise, it outputs the complete, ready-to-paste v8.3 brief and the 2 image paths (base photo + calibration sheet).
+> **Note for agents without a built-in image generator**: If your agent has an image-generation/editing MCP or subagent, it will generate the finished image directly in a single pass. Otherwise, it outputs the complete, ready-to-paste v8.6 brief and the 2 image paths (base photo + calibration sheet).
 
 ## Usage
 Simply upload any photo and ask:
