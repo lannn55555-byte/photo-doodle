@@ -1,10 +1,31 @@
-# Photo-to-Doodle Interaction Playbook v8.3 (2 图无污染 · 精简高信噪比)
+# Photo-to-Doodle Interaction Playbook v8.4 (笔触锁死 v8.3 · 新增反套路趣味脑洞引擎)
 
 Always attach **ONLY 2 images** (Base Photo + `pen-calibration-sheet.png`) and paste the **Verbatim v8.3 Style Kernel** from `../SKILL.md` word-for-word.
 
 ---
 
-## Anti-Repetition Subject Pool (8 大非人物方向优先，抽象小人 ≤ 15%)
+## Anti-Cliché Wit & Surprise Engine (先毙掉第一个安全想法！)
+
+**Rule #0 — Kill the First Safe Cliché**:
+- ❌ Beach / Sea → kite, sailboat, seagull *(too predictable—ban!)*
+- ❌ Street / Lamp / Traffic Light → hanging potted plant, book *(too safe—ban!)*
+- ❌ Coffee / Drink → plain steam, spoon *(too boring—ban!)*
+
+Instead, pick **1 of these 4 Wit Engines** to make the viewer smile or say *"wait, that's genius!"*:
+1. **Reality Hijack (错用照片里的真实物理元素)**：
+   - Treat the **razor-straight ocean horizon as a clothesline** (hanging 1–2 crooked garments/socks right off the horizon!) or a zipper;
+   - Treat a **sharp diagonal wall shadow as a playground slide** or a cliff edge;
+   - Treat **curved railway tracks as a 5× stretched cat's body**, or **crosswalk stripes as piano keys / a treadmill**.
+2. **Caught-in-the-Act / Precarious Timing (正在发生的搞笑小意外)**：
+   - The **little glowing figure inside a pedestrian traffic light climbing out of the box**;
+   - A crooked creature caught stealing/poking/balancing a real object right on the brink of toppling.
+3. **Deadpan Absurd Juxtaposition (一本正经的荒诞冷幽默)**：
+   - A **crooked periscope or giant bathtub drain-plug chain** emerging from a moody minimalist ocean;
+   - A deadpan eccentric creature doing something hilariously mundane in a dramatic architectural space.
+4. **4th-Wall / Rebellious Shadow (破壁与叛逆影子)**：
+   - Give a real object a **rebellious shadow** that doesn't match it (a cup's shadow turning into a cat, a pole's shadow running away), or have a crooked hand/claw reach in from outside the photo edge to flick a real switch/light.
+
+## Subject Diversity Pool (8 大非人物方向优先，抽象小人 ≤ 15%)
 1. 歪斜生活器物伴生（高脚杯、茶壶、歪台灯、小梯子、酒瓶 + 视线引导延展毛巾/桌布）
 2. 植物蔓生与破框生长（从书缝、杯口、窗角、口袋长出的断墨枝叶野花）
 3. 极简怪诞小动物借位（扁土豆头海鸟、扒书沿小猫、铁轨长猫、怪蛙）
