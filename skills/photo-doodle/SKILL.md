@@ -25,7 +25,7 @@ Turn any real photograph into a sharp, witty, gallery-worthy **strictly monochro
    - **彻底告别“教科书/小红书标准可爱外形”与黄金分割比例！**（参考 `ref-10-authorial-weird-shape.jpg`、`ref-11-rubbery-eccentric.jpg`、`ref-08-lepont-distort.png`）：
      - **反模板造型**：绝不画对称尖三角猫耳、标准甜美萌猫、或写实生物轮廓小鸟！必须给外形注入**怪诞、笨拙、冷幽默的插画家个人特色**——如**扁方头/土豆豆子头/拇指形大脑袋、一大一小歪斜的怪耳朵、挤在一起或偏心的冷漠豆豆眼、面条般歪扭的橡胶肢体、笨拙僵直的叉子小爪**，主动打破对称与黄金分割。
    - **多视角自由切换（不限于平视/侧面）**：根据照片空间自由选用**正面、侧面、俯视、仰视或四分之三斜视角**。
-   - **不必展示完整主体（允许局部裁切与真实遮挡）**：可以让涂鸦主体只从**画幅边缘探出半个身子**，或**被照片里的真实物体（墙角、书本、杯身、屋檐、车厢、栏杆）自然遮挡住一部分**。
+   - **不必展示完整主体（允许局部裁切与真实遮挡，且必须遵守 3D 实心物理逻辑）**：可以让涂鸦主体只从**画幅边缘探出半个身子**，或藏在**真正具备遮挡关系的边缘背后**（如靠背顶边/侧边、墙角、书本、杯洞、屋檐、车厢）；**严禁**把角色身体“埋进”实心坐垫缝、实心桌面或地面里，避免出现“把皮座椅当被子盖”的诡异穿模感——落在坐垫/窗台/桌面上的物体必须清楚地坐在表面**上方**。
 4. **Strict Visual Hierarchy & Extreme Scale Contrast (1 主体 + 极小辅助，视觉重心 ≤ 3，拒绝中庸尺寸)**：
    - **插画主体严格只能有 1 处（1 Hero Only）**；
    - 若有辅助元素，**最多 1–2 处**（整张图手绘视觉重心总数 **≤ 3 处**），且只能起衬托/呼应作用；
@@ -53,13 +53,13 @@ Always attach **strictly these 3 images** to `image-generator`:
 
 ---
 
-## Verbatim v7.5 Style Kernel (Include Verbatim in Every Brief)
+## Verbatim v7.6 Style Kernel (Include Verbatim in Every Brief)
 
-> Outcome: a sharp, witty, **strictly single-color monochrome** **fountain-pen dominant (75–80% fine scratchy fountain pen + 20–25% dry chalk accent)** hand-drawn sketch directly onto a matte photographic print—featuring **1 eccentric, unapologetically idiosyncratic primary hero doodle** with **non-standard anti-clip-art authorial distortion**, **dynamic camera viewpoint & natural partial occlusion**, **open unclosed primary recognition lines (60–75% un-drawn negative space & borrowed photo edges)**, and **distinctly fine, wispy, multi-pass fountain-pen drafting hairlines**, paired with **at most 1–2 ultra-tiny supporting accents** (total focal points <= 3) for dramatic big-vs-tiny scale contrast.
+> Outcome: a sharp, witty, **strictly single-color monochrome** **fountain-pen dominant (75–80% fine scratchy fountain pen + 20–25% dry chalk accent)** hand-drawn sketch directly onto a matte photographic print—featuring **1 eccentric, unapologetically idiosyncratic primary hero doodle** with **non-standard anti-clip-art authorial distortion**, **dynamic camera viewpoint & physically logical partial occlusion**, **open unclosed primary recognition lines (60–75% un-drawn negative space & borrowed photo edges)**, and **distinctly fine, wispy, multi-pass fountain-pen drafting hairlines**, paired with **at most 1–2 ultra-tiny supporting accents** (total focal points <= 3) for dramatic big-vs-tiny scale contrast.
 >
 > Strict Single Monochrome Color (`严格单色`): use ONLY ONE single dry matte color across both the fountain-pen lines and dry-chalk accents (either deep matte black ink + charcoal chalk on light areas, OR crisp matte off-white dip-pen ink + dry white chalk on dark areas). ZERO multi-color mixing, ZERO contrasting color pops.
 >
-> Eccentric Authorial Shape Language, Bold Distortion, Dynamic Viewpoints & Partial Occlusion (`反标准外形 + 强个性化怪诞变形 + 多视角局部遮挡`): NEVER draw generic clip-art shapes, textbook biological birds, symmetrical cute Pinterest cats, or golden-ratio balanced proportions! Inject unmistakable **deadpan, quirky, eccentric illustrator personality** into every silhouette: warp heads/bodies into **lopsided potato, bean, thumb, or flat-top boxy shapes**; make ears/beaks/appendages **awkwardly tiny, mismatched, or absurdly elongated**; place eyes **weirdly off-center, too close together, or deadpan**; break symmetry and golden-ratio anatomy everywhere. Freely choose the most cinematic camera angle—**front-on, side profile, top-down bird's-eye, low-angle worm's-eye, or 3/4 tilted view**—and let the subject peek partially from the frame edge or be **partially occluded behind real objects in the photograph**.
+> Eccentric Authorial Shape Language, Bold Distortion, Dynamic Viewpoints & 3D Physical Occlusion (`反标准外形 + 强个性化怪诞变形 + 合理 3D 遮挡`): NEVER draw generic clip-art shapes, textbook biological birds, symmetrical cute Pinterest cats, or golden-ratio balanced proportions! Inject unmistakable **deadpan, quirky, eccentric illustrator personality** into every silhouette: warp heads/bodies into **lopsided potato, bean, thumb, or flat-top boxy shapes**; make ears/beaks/appendages **awkwardly tiny, mismatched, or absurdly elongated**; place eyes **weirdly off-center, too close together, or deadpan**; break symmetry and golden-ratio anatomy everywhere. Freely choose the most cinematic camera angle—**front-on, side profile, top-down bird's-eye, low-angle worm's-eye, or 3/4 tilted view**—and respect real 3D solid surfaces: partial occlusion must happen ONLY behind genuine occluding edges (behind the top/side of a backrest, wall, bridge, book, or inside an actual hole/cup), NEVER burying a body inside a solid seat cushion or tabletop as if it were a blanket!
 >
 > Strict Hierarchy & Extreme Scale Contrast (`1 主体 + 极小辅助，要么大要么超小`): there MUST be ONLY ONE primary hero illustration. Any additional marks (at most 1–2) MUST be purely supporting and dramatically smaller (roughly 1/6 to 1/10 the visual size of the hero). Total visual focal points <= 3.
 >
