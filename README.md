@@ -1,4 +1,4 @@
-# photo-doodle (照片融合手绘插画 Skill · v8.6)
+# photo-doodle (照片融合手绘插画 Skill)
 
 An AI Agent Skill that transforms any user-uploaded photograph into a **strictly single-color monochrome, fine-physical-pen hand-drawn mixed-media artwork**—preserving the original photograph 100% while overlaying 1 realistic-world-scale, boldly distorted interactive doodle with **zero text**.
 
