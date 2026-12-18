@@ -13,7 +13,7 @@ description: >-
   照片涂鸦互动、photo doodle). Defaults to 1 single-pass finished image with zero text.
 ---
 
-# Photo-Doodle Fusion Skill v8.6 (纯线条抽象 · 无例句锚定 · 温暖反套路物理细钢笔版)
+# Photo-Doodle Fusion Skill
 
 Overlay a warm, witty, **strictly monochrome fine-physical-pen** drawing onto any real photograph—preserving the photo 100% while keeping every drawn element in **pure minimalist abstract line shorthand** (never realistic anatomy or detailed outlines).
 
